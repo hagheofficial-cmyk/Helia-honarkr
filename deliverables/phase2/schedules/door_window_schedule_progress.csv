@@ -1,0 +1,10 @@
+﻿type_code,type,measured_plan_width_mm,height_mm,frame_panel_glazing,swing,status
+D-01,Internal hinged door,900,TBD,TBD,Plan swing present; room assignment not tagged,Width measured from source plan arc; height/specification absent
+D-02,Wider internal / service door,1000,TBD,TBD,Plan swing present; room assignment not tagged,Width measured from source plan arc; height/specification absent
+D-03,Main entrance door,1200,TBD,TBD,Existing elevation dimension 1.20 m; verify clear width,Width shown in source elevation; height/material absent
+D-04,Compact wet-area door,850,TBD,TBD,Plan swing present; room assignment not tagged,Width measured from source plan arc; height/specification absent
+W-01,"Plan window group, nominal width 1800",1800,TBD,TBD,Opening operation not tagged,Plan opening width measured; elevation/sill/head schedule absent
+W-02,"Plan window group, nominal width 1600",1600,TBD,TBD,Opening operation not tagged,Plan opening width measured; elevation/sill/head schedule absent
+W-03,"Plan window group, nominal width 2200",2200,TBD,TBD,Opening operation not tagged,Plan opening width measured; elevation/sill/head schedule absent
+W-04,"Large glazed opening, nominal width 3000",3000,TBD,TBD,Source plan layer is 06_WINDOWS; operation to verify,Plan opening width measured; elevation/sill/head schedule absent
+X-01,Cross-marked 3.60 x 3.40 m plan element (type TBD),3600 bounding width,3400 bounding height,Not applicable / TBD,Not identified,"Symbol is on 06_WINDOWS layer; may be void, room or other element; not confirmed as a window/opening"

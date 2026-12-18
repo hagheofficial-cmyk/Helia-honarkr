@@ -1,0 +1,153 @@
+{
+  "source_dwgs": {
+    "ALL_PLANS_COMBINED.dwg": {
+      "sha256": "724764a2560d93c453484146b11c8b15dcdbfacb7c3381e7f4252c2593ac2f4c"
+    },
+    "FACADE_ELEVATION.dwg": {
+      "sha256": "1ce24d6f4419b51a76689a98bb2df8416739b4df50402f36b7dc5f40617a9af7"
+    }
+  },
+  "dxf": {
+    "Existing_Plans_Converted.dxf": {
+      "version": "AC1032",
+      "modelspace_entities": 12014,
+      "units": 6,
+      "layers": 28,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    "Existing_Facades_Converted.dxf": {
+      "version": "AC1032",
+      "modelspace_entities": 2297,
+      "units": 4,
+      "layers": 46,
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "unit_review": "Source header declares millimetres; dimension labels read in metres; verify scale before cross-file use."
+    },
+    "P2_Lightwell_Overlay.dxf": {
+      "version": "AC1032",
+      "modelspace_entities": 12139,
+      "units": 6,
+      "layers": 33,
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "proposal_layers": [
+        "P2-LW-OPTION",
+        "P2-LW-DIM",
+        "P2-LW-NOTE",
+        "P2-LW-SECTION",
+        "P2-LW-GLAZING"
+      ]
+    },
+    "P2_Facade_Concept.dxf": {
+      "version": "AC1032",
+      "modelspace_entities": 191,
+      "units": 6,
+      "layers": 13,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    }
+  },
+  "pdf": {
+    "pages": 6,
+    "page_size_pt": [
+      1190.6,
+      841.9
+    ],
+    "text_chars_by_page": [
+      2162,
+      1467,
+      1347,
+      2748,
+      3347,
+      2934
+    ]
+  },
+  "schedules": {
+    "deliverable_status.csv": {
+      "rows": 11
+    },
+    "door_window_schedule_progress.csv": {
+      "rows": 9
+    },
+    "facade_material_schedule.csv": {
+      "rows": 6
+    },
+    "interior_material_key.csv": {
+      "rows": 14
+    },
+    "room_finish_schedule.csv": {
+      "rows": 58
+    }
+  },
+  "models": {
+    "facade_concept.glb": {
+      "geometry_objects": 328,
+      "bounds_m": [
+        [
+          -15.0,
+          -18.0,
+          -0.11999999731779099
+        ],
+        [
+          28.0,
+          44.0,
+          16.350000381469727
+        ]
+      ]
+    },
+    "facade_concept.obj": {
+      "geometry_objects": 7,
+      "bounds_m": [
+        [
+          -15.0,
+          -18.0,
+          -0.12
+        ],
+        [
+          28.0,
+          44.0,
+          16.35
+        ]
+      ]
+    },
+    "mtl_glass_alpha": "0.85"
+  },
+  "renders": {
+    "01_front_three_quarter.png": {
+      "pixels": [
+        2200,
+        1500
+      ],
+      "mode": "RGB"
+    },
+    "02_entry_eye_level.png": {
+      "pixels": [
+        2200,
+        1500
+      ],
+      "mode": "RGB"
+    },
+    "03_rear_lightwell.png": {
+      "pixels": [
+        2200,
+        1500
+      ],
+      "mode": "RGB"
+    }
+  },
+  "lightwell_review": {
+    "status": "HOLD - no option selected or code-checked",
+    "source_cross_mark_bbox_m": [
+      3.6,
+      3.4
+    ],
+    "legacy_overlay_clear_size_m": [
+      2.4,
+      2.4
+    ],
+    "symbol_meaning_open_to_sky_and_vertical_alignment_confirmed": false,
+    "plan_geometry_modified": false
+  }
+}

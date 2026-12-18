@@ -1,0 +1,15 @@
+﻿code,category,material,color,module_or_thickness,execution_notes
+IF-01,Floor,Engineered oak flooring,Natural oak / matte (color not stated in source),12 mm board per source; underlay and adhesive by substrate,Floating or bonded system subject to acoustic and substrate review
+IF-02,Floor,Porcelain tile,Color/pattern not stated in source,800 x 800 mm module per source; product thickness TBD,Set out to room axes; grout and movement joints per manufacturer
+IF-03,Floor,Anti-slip ceramic tile,Color/pattern not stated in source,300 x 300 mm module per source; product thickness TBD,Wet-room falls and waterproofing to specialist design
+IF-04,Floor,Porcelain tile,Color/pattern not stated in source,600 x 600 mm module per source; product thickness TBD,Stair finish; nosing/anti-slip detail to be coordinated
+IF-05,Floor,Polished / sealed concrete,Concrete grey,Existing slab build-up unknown,Parking finish and line marking; confirm slip and oil resistance
+IW-01,Wall,Gypsum plaster + emulsion paint,Color not stated in source,Thickness not stated,Primer and washable finish to approved sample
+IW-02,Wall,Painted exposed concrete,Color not stated in source,Existing substrate,Patch/repair level and sealer to be agreed
+IW-03,Wall,Paint + feature timber panel,Timber tone not stated in source,Panel thickness / backing TBD,Allow concealed fixing and movement gaps
+IW-04,Wall,Ceramic tile to 2.40 m + mosaic,Color/pattern not stated in source,Tile thickness TBD,Wet-area waterproofing behind finish; source height retained
+IW-05,Wall,Ceramic tile 300 x 450 mm to 2.40 m,Color/pattern not stated in source,Tile thickness TBD,Wet-area waterproofing behind finish; source height retained
+IC-01,Ceiling,Painted exposed-concrete soffit,White / color not stated,Existing soffit,Services coordination required before closing / painting
+IC-02,Ceiling,Exposed concrete soffit,Natural concrete,Existing soffit,Surface repair and service routes to be coordinated
+IC-03,Ceiling,"Gypsum plaster, painted",Color not stated,Thickness not stated,Ceiling level and access panels absent from source
+IC-04,Ceiling,"Moisture-resistant gypsum board, painted",Color not stated,Board build-up / ceiling void TBD,"Wet-room service access, ventilation and condensation to be coordinated"

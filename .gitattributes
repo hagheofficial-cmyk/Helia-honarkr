@@ -1,0 +1,8 @@
+# Preserve generated CAD/binary deliverables byte-for-byte in Git.
+*.pdf binary
+*.png binary
+*.glb binary
+*.dxf binary
+
+# Generated schedules use standard CRLF CSV records.
+*.csv whitespace=cr-at-eol

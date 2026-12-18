@@ -1,0 +1,8 @@
+# Workspace extraction / visual QA files (source archive remains tracked)
+/extracted/
+/pdf_png/
+/node_modules/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store

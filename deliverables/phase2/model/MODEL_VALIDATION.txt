@@ -1,0 +1,5 @@
+GLB reopened with trimesh. Geometry objects: 328
+OBJ reopened with trimesh. Material-group geometry objects: 7
+GLB scene bounds (m): [[-15.0, -18.0, -0.11999999731779099], [28.0, 44.0, 16.350000381469727]]
+OBJ scene bounds (m): [[-15.0, -18.0, -0.12], [28.0, 44.0, 16.35]]
+OBJ/MTL and GLB are concept massing outputs; not a structural/BIM model.

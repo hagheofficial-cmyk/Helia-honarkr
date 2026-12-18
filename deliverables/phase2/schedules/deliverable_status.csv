@@ -1,0 +1,12 @@
+﻿item,status,note
+Source audit / existing plans and elevations,Complete,Two AC1032 DWGs parsed; geometry preserved in converted editable DXF baseline
+Façade elevation concept + material codes,Concept issued,New front/side composition; existing heights and overall widths retained; openings need plan coordination
+Legacy lightwell study L-01 + Section A-A,HOLD / UNVERIFIED,2.40 x 2.40 m sketch is not selected or code-checked; do not use as a legal solution
+Section B-B,Schematic only,Core position indicated; stair/elevator/foundation details await structural and measured data
+Interior finish schedule,Extracted / coded,58 source rows preserved; material thicknesses/colors missing where not in source
+Door/window schedule,Progress only,"Plan widths measured; elevations, height, frame, glass and handing remain TBD"
+RCP / floor finish layouts,Blocked,Room mapping and MEP/lighting/AC data not supplied; no unsupported fixture locations added
+Kitchen / bath / WC / stair / lift enlargements,Blocked,"Room labels, clear dimensions, equipment and product data require client confirmation"
+Foundation plan / reinforcement,Not designed,"Requires structural model, loads and geotechnical report; no sizes or reinforcement invented"
+Native AutoCAD 2026 DWG / SKP,HOLD,Required native DWG not produced; DXF is not a substitute; SKP not requested/produced
+Photorealistic rendering,Not final,Current outputs are geometry-matched concept illustrations; photorealistic final waits for approved facade and materials
