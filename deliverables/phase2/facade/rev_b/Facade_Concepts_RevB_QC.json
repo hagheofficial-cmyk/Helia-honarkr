@@ -1,0 +1,103 @@
+{
+  "status": "CONCEPT REVIEW ONLY — NOT FOR PERMIT OR CONSTRUCTION",
+  "issue": "Rev B",
+  "source_plan_dxf": "deliverables/phase2/cad/Existing_Plans_Converted.dxf",
+  "source_facade_dxf": "deliverables/phase2/cad/Existing_Facades_Converted.dxf",
+  "source_units": "metres for plan; plotted 1:150 end elevation mapped to metres",
+  "front_view_orientation": "street-side view; local plan x increases left-to-right per owner confirmation",
+  "owner_gate_mapping_confirmed": {
+    "left_gate": "ramp to B1",
+    "right_gate": "direct to Level 00 parking",
+    "pedestrian_entry": "separate"
+  },
+  "ground_floor_plan_controls_opening_positions": true,
+  "ground_floor_openings_local_m": {
+    "left_gate_ramp_B1": {
+      "x": [
+        0.505,
+        4.005
+      ],
+      "clear_width": 3.5
+    },
+    "right_gate_level_00": {
+      "x": [
+        4.505,
+        8.005
+      ],
+      "clear_width": 3.5
+    },
+    "pedestrian_entry": {
+      "x": [
+        8.5,
+        9.7
+      ],
+      "clear_width": 1.2
+    }
+  },
+  "provisional_clear_heights_m_from_existing_end_elevation": {
+    "vehicle_gates": 2.8,
+    "pedestrian_door": 2.25,
+    "verification_required": true
+  },
+  "source_ramp_footprint_local_m": [
+    0.25,
+    1.0,
+    3.75,
+    21.0
+  ],
+  "source_ramp_size_m": [
+    3.5,
+    20.0
+  ],
+  "ramp_to_left_gate_center_offset_m": 0.255,
+  "left_gate_center_is_right_of_ramp_footprint_center_by_m": 0.255,
+  "ramp_section": "HOLD — no grade, vertical connection, direction, clear-wall width, or B1 level inferred",
+  "source_end_elevation_ground_gate_mismatch": "existing end elevation appears to show one wide vehicle opening; plan shows two separate openings; Rev B follows the plan",
+  "source_end_elevation_upper_geometry_entities_copied": 317,
+  "source_long_elevation_upper_entities_for_axonometric": 24,
+  "upper_windows_balconies_repositioned": false,
+  "long_axis_dimension_hold": {
+    "overall_m": 30.0,
+    "grid_chain_m": 29.5,
+    "status": "confirm survey / source coordination"
+  },
+  "jurisdiction": "Iran",
+  "code_compliance_checked": false,
+  "concept_options": [
+    {
+      "id": "01",
+      "name": "Light stone + timber spine",
+      "recommended_for_development": true
+    },
+    {
+      "id": "02",
+      "name": "Mineral plane + graphite frame",
+      "recommended_for_development": false
+    }
+  ],
+  "dxf_outputs": [
+    {
+      "file": "Facade_Concept_01_Stone_Timber.dxf",
+      "entity_count": 428,
+      "source_upper_entities_copied": 317,
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "units": 6
+    },
+    {
+      "file": "Facade_Concept_02_Mineral_Graphite.dxf",
+      "entity_count": 428,
+      "source_upper_entities_copied": 317,
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "units": 6
+    }
+  ],
+  "pdf": "Facade_Concepts_RevB.pdf",
+  "pdf_pages": 3,
+  "axonometric_image": "Facade_Concept_01_Stone_Timber_Axonometric.png",
+  "axonometric_status": "geometry-led concept massing; source side orientation/lightwell interpretation pending; not photorealistic",
+  "final_photorealistic_3d_render_created": false,
+  "construction_issue": false,
+  "legacy_open_stilt_option_a_used": false
+}
